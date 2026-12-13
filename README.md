@@ -6,7 +6,7 @@
   width="26%">
 
 ```markdown
-──────────────────────⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘─────────────────────────
+──────────────────────────⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘─────────────────────────────
   • Username: Kerchu
 
   • Location: Cordoba, Argentina
@@ -17,7 +17,7 @@
   • Speak: English (C1/C2) and Spanish (Native)
 
   • Interests: AI, CyberSec, Web Dev, QA
-╰─────────────────────⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘────────────────────────╯
+╰─────────────────────────⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘────────────────────────────╯
 ```
 
 <br>
@@ -42,15 +42,14 @@
           <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kerchu&amp;theme=vision_friendly_dark" alt="" align="left"/>
           <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kerchu&amp;theme=vision_friendly_dark&amp;utcOffset=-3" alt="" align="right"/>
         </div>
-        <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-          <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kerchu&amp;bg_color=000000&amp;color=ff8000&amp;line=ff8040&amp;point=403d3d&amp;area=true&amp;hide_border=true" alt="Ashutosh&#39;s github activity graph">
-        </a>
     </p>
 </div>
 
 
 
 ## <div align="center"> ⛩ My Technical Skills ⛩ </div>
+
+
 <!-- Table Icons -->
 <table align="center">
   <tr>
@@ -154,7 +153,7 @@
       </div>
     </th>
     <td>
-      <a href="https://archlinux.org/"><img src="https://skillicons.dev/icons?i=arch" height="45" alt="arch logo"/></a><img width="6px" height="1px">
+      <a href="https://linuxmint.com/"><img src="https://skillicons.dev/icons?i=mint" height="45" alt="mint logo"/></a><img width="6px" height="1px">
       <a href="https://www.microsoft.com/en-us/windows"><img src="https://skillicons.dev/icons?i=windows" height="45" alt="windows logo"/></a><img width="6px" height="1px">
     </td>
   </tr>
@@ -185,9 +184,6 @@
 <div align="center">
     <a href="https://github.com/Kerchu" target="_blank">
         <img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;">
-    </a>
-    <a href="https://x.com/KerchuX44" target="_blank">
-        <img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;">
     </a>
     <a href="https://www.linkedin.com/in/agustinrodriguezm/" target="_blank">
         <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;">
